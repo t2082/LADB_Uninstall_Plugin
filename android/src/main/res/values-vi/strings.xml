@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pairing_notification_channel_name">Ghép nối ADB</string>
+    <string name="pairing_notification_channel_description">Nhập mã ghép nối Wireless Debugging từ thông báo cục bộ.</string>
+    <string name="pairing_notification_start_title">Nhập mã ghép nối từ thông báo</string>
+    <string name="pairing_notification_start_text">Mở Wireless debugging &gt; Pair device with pairing code, rồi bấm Nhập mã 6 số trên thông báo này.</string>
+    <string name="pairing_notification_invalid_title">Mã ghép nối không hợp lệ</string>
+    <string name="pairing_notification_invalid_text">Hãy nhập đúng mã 6 chữ số trên màn hình Pair device with pairing code.</string>
+    <string name="pairing_notification_progress_title">Đang ghép nối thiết bị cục bộ</string>
+    <string name="pairing_notification_progress_text">Đã nhận mã 6 số. Đang tự dò endpoint Wireless Debugging và kết nối...</string>
+    <string name="pairing_notification_success_title">Ghép nối thành công</string>
+    <string name="pairing_notification_failure_title">Ghép nối thất bại</string>
+    <string name="pairing_notification_reply_action">Nhập mã 6 số</string>
+    <string name="pairing_notification_close_action">Đóng</string>
+    <string name="adb_tcp_connection_success">Kết nối thành công</string>
+    <string name="adb_tcp_connection_failed">Có lỗi xảy ra khi kết nối.</string>
+    <string name="adb_tcp_invalid_pairing_port">Cổng ghép nối không hợp lệ.</string>
+    <string name="adb_tcp_invalid_pairing_code">Hãy nhập đúng mã ghép nối 6 chữ số.</string>
+    <string name="adb_tcp_pairing_endpoint_not_found">Không tìm thấy endpoint ghép nối Wireless Debugging. Hãy giữ màn hình Pair device with pairing code đang mở và thử lại.</string>
+    <string name="adb_tcp_pairing_failed_retry">Ghép nối thất bại. Hãy kiểm tra lại mã 6 chữ số và giữ màn hình Pair device with pairing code đang mở.</string>
+    <string name="adb_tcp_pairing_all_endpoints_failed">Đã thử %1$d endpoint ghép nối (%2$s), nhưng đều thất bại. %3$s</string>
+    <string name="adb_tcp_pairing_timeout">Hết thời gian ghép nối. Hãy mở lại màn hình Pair device with pairing code và thử lại.</string>
+    <string name="adb_tcp_pairing_success_with_port">Đã ghép nối thành công và tìm thấy cổng kết nối cục bộ %1$s:%2$d.</string>
+    <string name="adb_tcp_pairing_success_without_port">Đã ghép nối thành công. Nếu ứng dụng chưa tự kết nối được, hãy mở Wireless debugging và nhập cổng kết nối vào ô Port.</string>
+    <string name="adb_tcp_uninstall_success">Gỡ cài đặt thành công.</string>
+    <string name="adb_tcp_restore_success">Khôi phục thành công.</string>
+    <string name="adb_tcp_no_adb_shell_output">Không có kết quả từ adb shell.</string>
+    <string name="adb_tcp_shell_timeout">ADB shell tới %1$s bị timeout trong lúc chạy: %2$s</string>
+    <string name="adb_tcp_shell_failed">ADB shell tới %1$s thất bại khi chạy: %2$s</string>
+    <string name="adb_tcp_missing_wireless_debugging_port">Chưa có cổng kết nối Wireless Debugging. Hãy ghép nối thiết bị cục bộ hoặc nhập Port hợp lệ.</string>
+    <string name="adb_tcp_connect_timeout">ADB connect tới %1$s bị timeout. Hãy kiểm tra Wireless Debugging vẫn đang bật.</string>
+    <string name="adb_tcp_connected_to_endpoint">Đã kết nối tới %1$s</string>
+    <string name="adb_tcp_cannot_connect_to_endpoint">Không thể kết nối tới %1$s.</string>
+    <string name="adb_tcp_generic_failure">Không thể xử lý yêu cầu ghép nối/client ADB cục bộ.</string>
+</resources>

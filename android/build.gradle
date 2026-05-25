@@ -1,4 +1,4 @@
-group = "com.example.adb_plugin"
+group = "com.akuro.ladb_uninstall_plugin"
 version = "1.0-SNAPSHOT"
 
 buildscript {
@@ -25,7 +25,7 @@ apply plugin: "com.android.library"
 apply plugin: "kotlin-android"
 
 android {
-    namespace = "com.example.adb_plugin"
+    namespace = "com.akuro.ladb_uninstall_plugin"
 
     compileSdk = 36
 
@@ -45,6 +45,12 @@ android {
 
     defaultConfig {
         minSdk = 24
+    }
+
+    packaging {
+        jniLibs {
+            useLegacyPackaging = true
+        }
     }
 
     dependencies {

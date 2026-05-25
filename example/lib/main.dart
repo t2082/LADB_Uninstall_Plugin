@@ -2,7 +2,7 @@ import 'package:flutter/material.dart';
 import 'dart:async';
 
 import 'package:flutter/services.dart';
-import 'package:adb_plugin/adb_plugin.dart';
+import 'package:ladb_uninstall_plugin/adb_plugin.dart';
 
 void main() {
   runApp(const MyApp());
@@ -58,12 +58,8 @@ class _MyAppState extends State<MyApp> {
       localizationsDelegates: AdbPluginLocalizations.localizationsDelegates,
       supportedLocales: AdbPluginLocalizations.supportedLocales,
       home: Scaffold(
-        appBar: AppBar(
-          title: Text(context.adbPluginL10n.pluginExampleTitle),
-        ),
-        body: Center(
-          child: Text(_buildPlatformLabel(context)),
-        ),
+        appBar: AppBar(title: Text(context.adbPluginL10n.pluginExampleTitle)),
+        body: Center(child: Text(_buildPlatformLabel(context))),
       ),
     );
   }
@@ -78,10 +74,9 @@ class _MyAppState extends State<MyApp> {
       return l10n.pluginExampleLoading;
     }
 
-    final platformVersion =
-        _platformVersion!.isEmpty
-            ? l10n.pluginExampleUnknownPlatformVersion
-            : _platformVersion!;
+    final platformVersion = _platformVersion!.isEmpty
+        ? l10n.pluginExampleUnknownPlatformVersion
+        : _platformVersion!;
     return l10n.pluginExampleRunningOn(platformVersion);
   }
 }

@@ -1,0 +1,35 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="pairing_notification_channel_name">ADB Pairing</string>
+    <string name="pairing_notification_channel_description">Enter the Wireless Debugging pairing code from the local notification.</string>
+    <string name="pairing_notification_start_title">Enter pairing code from notification</string>
+    <string name="pairing_notification_start_text">Open Wireless debugging &gt; Pair device with pairing code, then tap Enter 6-digit code on this notification.</string>
+    <string name="pairing_notification_invalid_title">Invalid pairing code</string>
+    <string name="pairing_notification_invalid_text">Enter the 6-digit code shown on Pair device with pairing code.</string>
+    <string name="pairing_notification_progress_title">Pairing local device</string>
+    <string name="pairing_notification_progress_text">Received the 6-digit code. Detecting the Wireless Debugging endpoint and connecting...</string>
+    <string name="pairing_notification_success_title">Pairing successful</string>
+    <string name="pairing_notification_failure_title">Pairing failed</string>
+    <string name="pairing_notification_reply_action">Enter 6-digit code</string>
+    <string name="pairing_notification_close_action">Close</string>
+    <string name="adb_tcp_connection_success">Connection successful</string>
+    <string name="adb_tcp_connection_failed">An error occurred while connecting.</string>
+    <string name="adb_tcp_invalid_pairing_port">Invalid pairing port.</string>
+    <string name="adb_tcp_invalid_pairing_code">Enter a valid 6-digit pairing code.</string>
+    <string name="adb_tcp_pairing_endpoint_not_found">Could not find the Wireless Debugging pairing endpoint. Keep the Pair device with pairing code screen open and try again.</string>
+    <string name="adb_tcp_pairing_failed_retry">Pairing failed. Check the 6-digit code and keep the Pair device with pairing code screen open.</string>
+    <string name="adb_tcp_pairing_all_endpoints_failed">Tried %1$d pairing endpoints (%2$s), but all failed. %3$s</string>
+    <string name="adb_tcp_pairing_timeout">Pairing timed out. Reopen the Pair device with pairing code screen and try again.</string>
+    <string name="adb_tcp_pairing_success_with_port">Pairing succeeded and found the local connection port %1$s:%2$d.</string>
+    <string name="adb_tcp_pairing_success_without_port">Pairing succeeded. If the app cannot connect automatically, open Wireless debugging and enter the connection port in the Port field.</string>
+    <string name="adb_tcp_uninstall_success">Uninstall successful.</string>
+    <string name="adb_tcp_restore_success">Restore successful.</string>
+    <string name="adb_tcp_no_adb_shell_output">No result from adb shell.</string>
+    <string name="adb_tcp_shell_timeout">ADB shell to %1$s timed out while running: %2$s</string>
+    <string name="adb_tcp_shell_failed">ADB shell to %1$s failed while running: %2$s</string>
+    <string name="adb_tcp_missing_wireless_debugging_port">No Wireless Debugging connection port is set. Pair the local device or enter a valid Port.</string>
+    <string name="adb_tcp_connect_timeout">ADB connect to %1$s timed out. Check that Wireless Debugging is still enabled.</string>
+    <string name="adb_tcp_connected_to_endpoint">Connected to %1$s</string>
+    <string name="adb_tcp_cannot_connect_to_endpoint">Cannot connect to %1$s.</string>
+    <string name="adb_tcp_generic_failure">Could not process the local ADB pairing/client request.</string>
+</resources>

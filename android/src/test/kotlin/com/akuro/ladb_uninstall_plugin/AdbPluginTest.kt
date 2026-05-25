@@ -1,4 +1,4 @@
-package com.example.adb_plugin
+package com.akuro.ladb_uninstall_plugin
 
 import io.flutter.plugin.common.MethodCall
 import io.flutter.plugin.common.MethodChannel
@@ -15,13 +15,13 @@ import kotlin.test.Test
 
 internal class AdbPluginTest {
     @Test
-    fun onMethodCall_getPlatformVersion_returnsExpectedValue() {
+    fun onMethodCall_unknownMethod_returnsNotImplemented() {
         val plugin = AdbPlugin()
 
-        val call = MethodCall("getPlatformVersion", null)
+        val call = MethodCall("unknown", null)
         val mockResult: MethodChannel.Result = Mockito.mock(MethodChannel.Result::class.java)
         plugin.onMethodCall(call, mockResult)
 
-        Mockito.verify(mockResult).success("Android " + android.os.Build.VERSION.RELEASE)
+        Mockito.verify(mockResult).notImplemented()
     }
 }
