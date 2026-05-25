@@ -1,0 +1,13 @@
+{
+  "@@locale": "en",
+  "pluginExampleTitle": "ADB Plugin example",
+  "pluginExampleLoading": "Loading platform version...",
+  "pluginExampleRunningOn": "Running on: {platformVersion}",
+  "@pluginExampleRunningOn": {
+    "placeholders": {
+      "platformVersion": {}
+    }
+  },
+  "pluginExampleUnknownPlatformVersion": "Unknown platform version",
+  "pluginExampleFailedToGetPlatformVersion": "Failed to get platform version."
+}

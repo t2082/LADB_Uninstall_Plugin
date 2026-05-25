@@ -1,0 +1,13 @@
+{
+  "@@locale": "vi",
+  "pluginExampleTitle": "Ví dụ ADB Plugin",
+  "pluginExampleLoading": "Đang tải phiên bản nền tảng...",
+  "pluginExampleRunningOn": "Đang chạy trên: {platformVersion}",
+  "@pluginExampleRunningOn": {
+    "placeholders": {
+      "platformVersion": {}
+    }
+  },
+  "pluginExampleUnknownPlatformVersion": "Không rõ phiên bản nền tảng",
+  "pluginExampleFailedToGetPlatformVersion": "Không thể lấy phiên bản nền tảng."
+}
